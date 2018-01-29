@@ -17,3 +17,8 @@ To access from Windows, several ssh client programs such as puTTY are available.
 
 - `last` command reports the history of successful previous login attempts by reading the /var/log/wtmp file.
 
+- `uname -a` - produces basic information about the system
+- `lscpi -m` displays information about PCI buses and the devices attached to them.
+- `lsusb` displays information about USB buses and devices connected to them. 
+- `gzip filepath/filepath/file` creates a compressed file of each files specified
+- `tar`or tape archive, creates, appends, updates, lists  and extract files to and fom a single file. 
