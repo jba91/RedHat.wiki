@@ -22,3 +22,4 @@ To access from Windows, several ssh client programs such as puTTY are available.
 - `lsusb` displays information about USB buses and devices connected to them. 
 - `gzip filepath/filepath/file` creates a compressed file of each files specified
 - `tar`or tape archive, creates, appends, updates, lists  and extract files to and fom a single file. 
+- The vi editor is a full-screen text editing tool that allows you to create and modify text files. 
