@@ -1,3 +1,11 @@
+# Chap 01
+## Virtual Console Screens
+**Console 1** Ctrl-Alt-F1
+**Console 1** Ctrl-Alt-F1
+**Console 1** Ctrl-Alt-F1
+**Console 1** Ctrl-Alt-F1
+**Console 1** Ctrl-Alt-F1
+**Console 1** Ctrl-Alt-F1
 Chapt 2
 
 - `ssh` command can be used to login another machine remotely.
