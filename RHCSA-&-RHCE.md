@@ -1,12 +1,15 @@
 # Chap 01
 ## Virtual Console Screens
-**Console 1** Ctrl-Alt-F1
-**Console 1** Ctrl-Alt-F1
-**Console 1** Ctrl-Alt-F1
-**Console 1** Ctrl-Alt-F1
-**Console 1** Ctrl-Alt-F1
-**Console 1** Ctrl-Alt-F1
-Chapt 2
+`
+    Console 1 Ctrl-Alt-F1 : main installer console
+    Console 2 Ctrl-Alt-F2 : root bash shell
+    Console 2 Ctrl-Alt-F2 : root bash shell
+    Console 2 Ctrl-Alt-F2 : root bash shell
+    Console 2 Ctrl-Alt-F2 : root bash shell
+    Console 2 Ctrl-Alt-F2 : root bash shell
+`
+
+# Chap 02
 
 - `ssh` command can be used to login another machine remotely.
 - `ssh user@ipaddress` or `ssh -l user ipaddress`
