@@ -1,13 +1,13 @@
 # Chap 01
 ## Virtual Console Screens
-`
+```
     Console 1 Ctrl-Alt-F1 : main installer console
     Console 2 Ctrl-Alt-F2 : root bash shell
     Console 2 Ctrl-Alt-F2 : root bash shell
     Console 2 Ctrl-Alt-F2 : root bash shell
     Console 2 Ctrl-Alt-F2 : root bash shell
     Console 2 Ctrl-Alt-F2 : root bash shell
-`
+```
 
 # Chap 02
 
