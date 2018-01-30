@@ -23,6 +23,12 @@ Console 6 [Ctrl-Alt-F6] : the default screen - GUI Installation
 /var/log/anaconda.yum.log       : Contains messages related to yum packages.
 ```
 
+## Notes
+The exam systems may not have the graphical support pre-installed. If you want to use the GUI
+environment during the exams, you will need to install X Window System and GNOME software groups using the
+yum group install `X Window System” “GNOME” –y` command. After the installation is complete, run the
+`systemctl set-default graphical.target` and then reboot the system. This eats ~15 minutes from exam time!
+
 # Chap 02
 
 - `ssh` command can be used to login another machine remotely.
