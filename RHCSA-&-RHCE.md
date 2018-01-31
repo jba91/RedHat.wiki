@@ -28,6 +28,7 @@ Console 6 [Ctrl-Alt-F6] : the default screen - GUI Installation
   /boot
   swap  must be a standard partition, cannot be a Logical Volume (LVM)
 ```
+LVM has overhead associated with it. It can have many disks underneath it. A standard partition requires only a single hard disk. Simple to troubleshoot, doesn't require the additional software needed for LVM. `/boot` is used only at boot time.
 
 ## Notes
 The exam systems may not have the graphical support pre-installed. If you want to use the GUI
