@@ -1,4 +1,5 @@
-https://www.certdepot.net/rhel7-rhcsa-sample-exam-1/
+* https://www.certdepot.net/rhel7-rhcsa-sample-exam-1/
+* https://access.redhat.com/sites/default/files/attachments/rh_ip_command_cheatsheet_1214_jcs_print.pdf
 
 # Chap 01
 ## Virtual Console Screens
