@@ -93,3 +93,41 @@ To access from Windows, several ssh client programs such as puTTY are available.
 
 `cd` - change directory 
 `cd ..` - go to up one level of the parent directory
+
+`ls -l` lists the files, sub-directories and the file permissions
+`
+drwxr-xr-x. 2 jba jba 4096 Sep  3 13:35  Desktop
+drwxr-xr-x. 6 jba jba 4096 Dec 20 18:05  Documents
+drwxr-xr-x. 6 jba jba 4096 Jan 31 12:55  Downloads
+drwxrwxr-x. 3 jba jba 4096 Dec  6 21:14  internetprogramming
+`
+Root,user,everyone
+For above, root has all permissions, main user can read and execute and outside users can also read and execute
+
+`cat` - cat command reads the contents of a file
+
+`more` - command that reads the file at the very beginning shows how much is left to read
+
+`head` - command shows the first few lines for the file
+`tail` - command shows the last few lines for the file
+`cp` - copy command - copy a file
+`mv` - move command - move a file
+`rm` - remove command - remove a file
+`rm -r` remove recursively - remove a directory with numerous files
+`find` command - search for a file
+
+`chmod` - change permissions of a file
+* r means root
+* w means write
+* x means execute
+`
+Octal    Binary    Symbolic Notation
+0         000             ---
+1         001             --x
+2         010             -w-
+3         011             -wx
+4         100             r--
+5         101             r-x
+6         110             rw-
+7         111             rwx 
+`
