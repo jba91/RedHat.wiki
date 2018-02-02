@@ -64,3 +64,32 @@ To access from Windows, several ssh client programs such as puTTY are available.
 - `gzip filepath/filepath/file` creates a compressed file of each files specified
 - `tar`or tape archive, creates, appends, updates, lists  and extract files to and fom a single file. 
 - The vi editor is a full-screen text editing tool that allows you to create and modify text files. 
+
+# Ch 03
+* Linux files are organized logically for ease of administration
+* Linux uses the conventional hierarchical directory structure where directories may contain both files and sub-directories.
+* `/` and `/boot` are created during a default RHEL7 installation
+* `/` is the root directory.
+`/etc` holds system configuration files. Some common sub-directories are _systemd, default, lvm, and skel_ which contain configuration files for systemd, defaults for user accounts and some other services, The Logical Volume Manager, and per-user shell startup template files, respectively.
+* `/root` - default home directory location for the root user. 
+* `/media` - this directory is for automatically mount removable media, such as floppy, CD, DVD and Zip drives.
+* `/mnt` - This directory is used to mount a file system temporarily.
+* `/boot` - file system that contains the Linux Kernel, boot support file, and boot configuration files.
+* `/var` contains data that frequently changes while the system is operational. Files holding log, status, spool, lock, and other dynamic data are located in this file system.
+
+* * `/var/log` - Storage for most system log files, such as system logs, boot logs, failed user logs, user logs, installation logs, cron logs, mail logs, etc
+
+* * `/var/opt` - For additional software installed in _/opt_ this directory stores log, status, and other variable data files for that software.
+
+* * `/var/spool` - Directories that hold print jobs, cron jobs, mail messages, and other queued items before being sent out are located here
+
+* * `/var/tmp` - Large temporary files or temporary files that need to exist for longer periods of time than what is allowed in /tmp are stored here.
+
+* `/home` - designated to hold the user's home directories. Each user account is assigned a home directory in which to save personal files. Each home directory is owned by the user the user directory is assigned to. 
+
+`/dev` - file system contains device nodes for physical hardware and virtual devices. The Linux kernel communicates with these devices through corresponding device nodes located here.
+
+`pwd` command that shows the current directory
+
+`cd` - change directory 
+`cd ..` - go to up one level of the parent directory
