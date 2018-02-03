@@ -117,7 +117,7 @@ For above, root has all permissions, main user can read and execute and outside 
 `find` command - search for a file
 
 `chmod` - change permissions of a file
-* r means root
+* r means read
 * w means write
 * x means execute
 `
@@ -131,3 +131,15 @@ Octal    Binary    Symbolic Notation
 6         110             rw-
 7         111             rwx 
 `
+`umask` - Linux assigns default permissions to a file or directory and the default permissions are calculated based on umask (or user mask) permission value subtracted from a preset value called _initial permission_. umask is a 3 digit value referring to the read/write/execute permissions for owner, group, and public.
+
+Initial permission = 777
+umask = 002
+
+ 777
+-002
+____
+ 775
+Which means that every new directory will have read,write and execute permissions to the owner and owner group and only read and execute permissions for everyone else.
+
+`useradd` - create new user
