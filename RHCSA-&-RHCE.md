@@ -143,3 +143,14 @@ ____
 Which means that every new directory will have read,write and execute permissions to the owner and owner group and only read and execute permissions for everyone else.
 
 `useradd` - create new user
+
+# Ch 03
+Shell
+
+Variable - temporary storage of data in memory. It stores information that is used  for customizing the shell environment and by many system and application processes to function properly. 
+
+2 types of variables: local and environment
+
+Local - private to the shell in which it is created and its value cannot be used by processes that are not started in that shell
+
+Environment - passed from the current shell to the sub-shell during the execution of a script. The value is stored in an environment variable that is passed from the parent process to the child process.
