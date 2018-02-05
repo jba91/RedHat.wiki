@@ -144,7 +144,8 @@ Which means that every new directory will have read,write and execute permission
 
 `useradd` - create new user
 
-# Ch 03
+# Ch 04
+
 Shell
 
 Variable - temporary storage of data in memory. It stores information that is used  for customizing the shell environment and by many system and application processes to function properly. 
