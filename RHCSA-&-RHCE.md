@@ -204,4 +204,5 @@ Using the tab key will complete the entire name of a command name, file, or dire
 ## Exam Tip
 The grep command is a handy tool to extract needed information from a file or command output. The extracted information can then be redirected to a file. The sequence of the grepped data remains unchanged.
 
-
+## Grep
+Use Grep for pattern matching. 
