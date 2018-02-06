@@ -207,3 +207,33 @@ The grep command is a handy tool to extract needed information from a file or co
 ## Grep
 Use Grep for pattern matching. 
 
+## ? Character
+Matches exactly one character, except for the leading period in a hidden file. 
+To list all directories under /var/log with exactly 3 characters:
+
+`[jba@Frosty ~]$ ls -d /var/log/???
+/var/log/gdm  /var/log/ppp
+`
+
+## Pipe Character " | "
+Used to send the output of one command as input to the next. This character is also used to define alternations in regular expressions. 
+
+_Process_ is a unit for provisioning system resources. It is any program, application, or command that runs on the system. A process is created in memory in its own address space when a program application or command is initiated. 
+They are organized in a hierarchical fashion. Each process has a parent process(calling process) and it may have one or more child processes and passes many of its attributes to them at the time of creation.
+
+An O.S. may have hundreds to thousands of processes running concurrently. Some are spawned at the system boot and sit in the memory and wait for an event to trigger.These background processes, _Daemons_, are critical to system operability.
+
+`ps` command lists the processes specific to the terminal where the command is from. 
+
+`ps -eaf` show 8 columns.
+
+UID - User ID of process owner
+PID - Process ID of the process
+PPID - Process ID of parent process
+C - show's processor utilization for the process
+STIME - Process start date or time
+TTY - Terminal in which the process was started
+TIME - Aggregated execution time for the process, including time spent in both userland and kernel space.
+CMD - name of the command or program
+
+A process changes its operating state multiple times during it's life cycle. Each process is in one state at any given time. These states are running, sleeping, waiting, stopped and zombie.
