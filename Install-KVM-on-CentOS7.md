@@ -8,6 +8,10 @@ $ sudo systemctl enable libvirtd
 
 $ sudo yum install "@X Window System" xorg-x11-xauth xorg-x11-fonts-* xorg-x11-utils
 
+$ sudo virsh --connect qemu:///system list
+ Id    Name                           State
+----------------------------------------------------
+
 ### Launch the virt-manager GUI:
 $ virt-manager
 
