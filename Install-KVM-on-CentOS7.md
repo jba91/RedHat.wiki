@@ -1,6 +1,7 @@
 * https://www.linuxtechi.com/install-kvm-hypervisor-on-centos-7-and-rhel-7/
 * https://www.linux.com/learn/intro-to-linux/2017/5/creating-virtual-machines-kvm-part-1
 * https://www.linux.com/learn/intro-to-linux/2017/5/creating-virtual-machines-kvm-part-2-networking
+* https://unix.stackexchange.com/questions/245628/configure-public-ip-addresses-in-kvm-vms
 
 ```
 $ sudo yum install qemu-kvm qemu-img virt-manager libvirt libvirt-python libvirt-client virt-install virt-viewer bridge-utils
