@@ -237,3 +237,16 @@ TIME - Aggregated execution time for the process, including time spent in both u
 CMD - name of the command or program
 
 A process changes its operating state multiple times during it's life cycle. Each process is in one state at any given time. These states are running, sleeping, waiting, stopped and zombie.
+
+Running - Process is executed by the system CPU
+Sleeping - Process is waiting for input from a user or another Process
+Waiting - Process is received input it was waiting for and is now ready to run as soon as its turn arrives
+Stopped - Process is currently halted and will not run even when its turn comes, unless its behavior is changed.
+Zombie - Process is dead. 
+
+all activities in _crond_ are logged to the /var/log/cron file. 
+_at_ commmand is used to schedule a one-time executino of a program in the future
+`at 1:15AM` (executes the task at 1:15AM)
+
+Exercise 4-1 
+At?
