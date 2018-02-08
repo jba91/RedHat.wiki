@@ -252,3 +252,17 @@ Exercise 4-1
 At?
 
 <h1>Chapt 05 <h1>
+RHEL is a set of RPM packages grouped together to form an O.S. 
+
+A software package is a group of files organized in a directory structure and metadata that makes a software app.Some files include installable scripts, configuration files, commands and library files. 
+
+Red Hat software packages follow a standard naming convention. Typically there are 5 parts to naming a package: package name, package version, package release, the Enterprise Linux the package is created for, and the processor architecture the package is built for. Example: [openssl-1.01e-34.el7.x86_64] 
+* openssl - package name
+* 1.0.1e - package version
+* 34 - package release
+* el7 - The Enterprise Linux  the package is created for, Enterprise Linux 7
+* x86_64 - Processor architecture the package is built for.
+
+### Managing Packages with RPM
+_rpm_ command _-q_ queries and displays packages. _-qa_ queries all installed packages. _-ql_ lists files in a package.
+
