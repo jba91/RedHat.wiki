@@ -275,5 +275,13 @@ Red Hat software packages follow a standard naming convention. Typically there a
 ### yum command
 _yum_ yellowdog updater modified - is the front-end to the _rpm_. It's versatiles and provides multiple ways for doing certain tasks. This utility requires that your system hsa access to a software repository.
 
+* _yum update_ - update every currently installed package
+* _yum checkupdate_ - check if your machine needs any updates without running it interactively
+* _yum upgrade_ same command as _update_ but with _--obsoletes_ flag set
+* _--obsoletes_ 
+* _yum provide_ - searches for packages
+* _yum -y remove_ - delete a package
 
+# Chapt 06 Configuring Server Virtualization and Network Installing
+ 
 
