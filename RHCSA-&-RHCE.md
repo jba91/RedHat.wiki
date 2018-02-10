@@ -282,8 +282,37 @@ _yum_ yellowdog updater modified - is the front-end to the _rpm_. It's versatile
 * _yum provide_ - searches for packages
 * _yum -y remove_ - delete a package
 
-# Chapt 06 Configuring Server Virtualization and Network Installing
- Benefits for Virtualization
+# Chapt 06
+## Configuring Server Virtualization and Network Installing Benefits for Virtualization
 * Allows the creation of multiple virtual machines on a single host
 * supports running instances.
 
+KVM or Kernel-based Virtual Machine - part of the Linux kernel and comes as a native hypervisor software for RHEL7
+In order for the host machine to be able to support the virtualization infrastructure via KVM, its processors must have integrated support for hardware virtualization. This support is referred to as VT-x for Intel Processors and AMID-V for AMD processors. You can use lscpu on the host machine to check whether the processors support this feature.
+
+`# lscpu | grep Virtualization`
+`[jba@pluto ~]$ lscpu
+Architecture:          x86_64
+CPU op-mode(s):        32-bit, 64-bit
+Byte Order:            Little Endian
+CPU(s):                8
+On-line CPU(s) list:   0-7
+Thread(s) per core:    1
+Core(s) per socket:    4
+Socket(s):             2
+NUMA node(s):          2
+Vendor ID:             GenuineIntel
+CPU family:            6
+Model:                 45
+Model name:            Intel(R) Xeon(R) CPU E5-2603 0 @ 1.80GHz
+Stepping:              7
+CPU MHz:               1199.953
+CPU max MHz:           1800.0000
+CPU min MHz:           1200.0000
+BogoMIPS:              3591.25
+Virtualization:        VT-x
+Hypervisor vendor:     vertical
+Virtualization type:   full
+`
+
+Virtual Network Switch - is a libvirt-constructed software switch to allow virtual machines to be able to communicate with the host and amongst one another. 
