@@ -264,5 +264,16 @@ Red Hat software packages follow a standard naming convention. Typically there a
 * x86_64 - Processor architecture the package is built for.
 
 ### Managing Packages with RPM
-_rpm_ command _-q_ queries and displays packages. _-qa_ queries all installed packages. _-ql_ lists files in a package.
+* _rpm_ command
+* _-q_ queries and displays packages. 
+*_-qa_ queries all installed packages.
+* _-ql_ lists files in a package.
+* _-F_ upgrades an **existing package**
+* _-h_ show installation progress
+* _v_ Display detailed information
+
+### yum command
+_yum_ yellowdog updater modified - is the front-end to the _rpm_. It's versatiles and provides multiple ways for doing certain tasks. This utility requires that your system hsa access to a software repository.
+
+
 
