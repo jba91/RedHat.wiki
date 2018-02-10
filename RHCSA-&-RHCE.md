@@ -283,5 +283,7 @@ _yum_ yellowdog updater modified - is the front-end to the _rpm_. It's versatile
 * _yum -y remove_ - delete a package
 
 # Chapt 06 Configuring Server Virtualization and Network Installing
- 
+ Benefits for Virtualization
+* Allows the creation of multiple virtual machines on a single host
+* supports running instances.
 
