@@ -316,3 +316,11 @@ Virtualization type:   full
 `
 
 Virtual Network Switch - is a libvirt-constructed software switch to allow virtual machines to be able to communicate with the host and amongst one another. 
+
+
+# Chapt 07
+
+### Linux Boot Process
+RHEL goes through the _boot_ process when the system is powered up or reset, lasting until all enabled services are started a login prompt appears. 
+
+4 Phases: Firmware, GRUB, 
