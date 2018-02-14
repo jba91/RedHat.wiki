@@ -323,4 +323,19 @@ Virtual Network Switch - is a libvirt-constructed software switch to allow virtu
 ### Linux Boot Process
 RHEL goes through the _boot_ process when the system is powered up or reset, lasting until all enabled services are started a login prompt appears. 
 
-4 Phases: Firmware, GRUB, 
+4 Phases: Firmware, GRUB, Kernel and Initialization phase
+
+1. Firmware phase - UEFI or BIOS that is stored in flash memory.First runs POST or Power-on-self-test which detects, tests and initialize the hardware components. It also installs appropriate drivers for the video hardware and for the video hardware and begins displaying system messages on the screen. The firmware scans the available storage devices in an effort to locate a boot device.
+
+2. GRUB phase - searches for the kernal in /boot file system. It  extracts the kernel code from /boot into memory, decompresses it, and loads it based on the configuration defined in the /boot/grub2/grub.cfg file.
+
+3. Kernel phase - the kernel loads the initial RAM disk image from the /boot file system into memory after decompressing and extracting it. The kernel mounts this image. This allows the kernel to bypass mounting the actual physical root file system in order to be fully functional. The kernel loads necessary modules from the initrd image to allow access to the physical disks and the partitions and file systems therein. 
+
+4. Initialization phase - Final phase that takes over control from the kernel and continues the boot process. In RHEL7, systemd has replaced both  SysVinit and Upstart as the default system initialization scheme, systemd starts all enabled userspace system and network services, and brings the system up to the preset boot target. The system boot process is considered complete when all enabled services are operational for the boot target and users are able to log in to the system.
+
+## GRUB 
+![](http://www.omgubuntu.co.uk/wp-content/uploads/2012/09/grub2-in-ubuntu.jpg)
+
+Boot loader presents a menu with a list of bootable kernels available.It waits a pre-determined amount of time before it times out and starts booting the default kernel. You can use the arrow keys to choose to boot the system using the default boot device with all the configured default settings.
+
+The GRUB menu shows a list of bootable kernels at the top. You can change the selection using the up or down arrow keys. 
