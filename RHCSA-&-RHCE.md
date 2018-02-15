@@ -341,3 +341,5 @@ Boot loader presents a menu with a list of bootable kernels available.It waits a
 The GRUB menu shows a list of bootable kernels at the top. You can change the selection using the up or down arrow keys. Pressing _e_ allows you to edit a selected kernel menu or go to the grub> command prompt by pressing _c_. 
  
 /etc/default/grub configuration file defines directives that govern how GRUB behaves at boot time. Generally you don't need to make changes to the /etc/default/grub file as the default settings are good enough for normal system operation. 
+
+
