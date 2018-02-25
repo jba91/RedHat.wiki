@@ -1,2 +1,2 @@
-Installed KVM in a CentOS machine 
+After installing KVM,
 Created a Ubuntu Server VM 
