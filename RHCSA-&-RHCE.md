@@ -342,4 +342,30 @@ The GRUB menu shows a list of bootable kernels at the top. You can change the se
  
 /etc/default/grub configuration file defines directives that govern how GRUB behaves at boot time. Generally you don't need to make changes to the /etc/default/grub file as the default settings are good enough for normal system operation. 
 
+**Linux Kernel**
+
+RHEL 7.0 comes with Linux Kernel 3.10 as the default. It provides a 64 bit operating environment and provides libraries to support both 32 and 64 bit apps.
+
+Linux Kernel is made of software components called modules that work together as a single entity to allow programs, services and applications to run smoothly. Modules are device drivers that are used for controlling hardware devices, such as controller cards and peripheral devices, as well as software components such as LVM, file systems and networking. Some of these modules are static to the kernel. 
+
+A Linux Kernel has both static and dynamic modules referred to as modular kernel. Made up of critical and vital components and loads dynamic modules automatically on demand, making it faster and more efficient in terms of overall performance and less vulnerable to crashes. 
+
+RHEL7 is available with the kernel that is designed to support diverse processor architecture. such as 64-bit INTEL, AMD, PowerPC in single, multicore and multiprocessor configurations. 
+
+RHEL& contains additional kernel packages.
+
+* Kernel - Main kernel package that contains the Linux Kernel called vmlinuz
+* Kernel-devel - includes support to build modules against the kernel package.
+* Kernel-tools - Includes tools to manipulate the kernel.
+* Kernel-tools-libs - Includes the libraries to support the kernel tools.
+* Kernel-firmware - Includes the firmware files that are required by various devices to operate.
+* Kernel-headers - Includes C Header Files that specify the interface between the kernel and userpsace libraries and programs
+* Kernel-debug - Includes debugging support
+* Kernel-debug-devel - Includes support to build modules against the debug kernel.
+
+To Determine Kernel Version
+`[jba@Frosty Downloads]$ uname -r`
+`4.14.18-200.fc26.x86_64`
+
+
 
