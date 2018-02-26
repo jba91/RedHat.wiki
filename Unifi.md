@@ -13,6 +13,14 @@ Install Openssh-server
 _Refer to link and follow the instructions_
 
 sudo apt-get install unifi
+Check that unifi is active 
+
+Go to https://ipaddressofhost:8080 or :8443 which redirected me to the unifi.
+
+Choose the device you want to configure
+set admin, admin email and password.
+
+
 
 
 
