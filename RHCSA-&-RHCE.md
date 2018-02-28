@@ -367,5 +367,40 @@ To Determine Kernel Version
 `[jba@Frosty Downloads]$ uname -r`
 `4.14.18-200.fc26.x86_64`
 
+4 - Major Version
+.14 - Major revision
+.18 - Kernel Patch version
+200 - Red Hat version
+fc26 - Fedora 26
+.x86_64 - Processor architecture
+
+/boot file system is created at system installation and its purpose is to store kernel and associated files. The file system also stores any updated or modified kernel data.
+
+Installing and Updating Kernel must be taken with extra care, as it might end up leaving your system in an unbootable state. It is recommended that you have a bootable media handy prior to starting either process. 
+
+EXAM TIP: Always install a higher version of the kernel instead of updating the existing one. This will add the
+new kernel to the system without affecting the current kernel. The existing kernel must still be intact and available
+for boot.
+
+The process for installing and updating the kernel is the same. The rpm command may be used if you wish the tasks manually, otherwise the yum command and the PackageKit are available to carry out these tasks hassle-free.
+
+Use the following to update the kernel
+`yum -y update kernel` 
+
+Check if the kernel package is updated.
+`yum list installed kernel`
+
+**To Install New Modules**
+RHEL detects hardware devices and loads appropriate modules automatically; however there may be instances when a device is left undetected or added online(as in case of SAN disk allocation). 
+
+`init` and `upstart` - init program is the first process that spawns in the userland at system boot. Serves as
+the root process for all the processes that start on the system thereafter.
+
+`systemd` (short for system daemon) is another alternative for the SysVinit model. It is a system and service management mechanism that has superseded its precursors in terms of rapidity and capability
+
+Units are systemd objects that are used for organizing boot and maintenance tasks, such as hardware initialization,
+socket creation, file system mounts, and service startups. Unit configuration is stored in their respective configuration files, which are auto-generated from other configurations, created dynamically from the system state, produced at runtime, or user-developed. 
+
+Unit files contain common and specific configuration elements. Common elements fall under the [Unit] and [Install] sections, and comprise description, documentation location, dependency information, conflict information, and other options that are independent of the type of unit. The unit specific configuration data is located under the unit type section: [Service] for the service unit type, [Socket] for the socket unit type, and so forth.
 
 
