@@ -465,6 +465,52 @@ service or during testing it to identify and address any issues encountered.
 
 # Chapter 08
 
+passwd file 
+in /etc/passwd contains vital user login data.
+
+user1:x:1000:1000:Regular User:/home/user1:/bin/bash
+
+username password UID GID comments home directory shell 
+
+Shadow password mechanism provides a more secure password for local users. With the shadow password mechanism active, a user is initially checked in the passwd file for existence and then in the shadow file for authenticity.The shadow file contains extended user authentication information.
+
+The passwd and shadow files are particularly important, as they are the primary sources for validating local user existence and authenticating them. 
+
+Best to modify the passwd file manually using vi. If another user attempts to change their password while the file is being edited, it results in a successful password update for the user. Unfortunately, this change is lost when the file is later saved by the administrator.
+
+To prevent this from happening, and to prevent any corruption resulting from such a condition, the shadow-utils
+package offers two tools called vipw and vigr that allow a privileged user to edit the passwd and group files while disabling write access to them.
+
+Shadow password mechanism that enables the use of _shadow_ and _gshadow_ files for storing user and group passwords and password aging information may be deactivated if desired. However this is undesirable and unrecommended action unless there is a specific need to do so. 
+
+## Managing User Accounts 
+useradd - add user 
+usermod - modify user attributes.
+userdel - delete user
+passwd - set or modifiy a user's password
+
+
+useradd,usermod and userdel commands
+-b defines the absolute path to the base directory for placing user home directories
+-c describes useful info about the user
+-d defines the absolute path to the user home directory.
+-D displays or modifies the user home directory
+-a append, adds a user to the supplementary group(s)
+-l login specifies a new login name
+
+
+## chage command
+used to set and alter password aging parameters on a user account. It supports a number of options in both short and long versions. 
+
+`chage -d` ; specifies a date in the YYYY-MM-DD format or number of days since the epoch time. 
+
+
+
+
+ 
+
+
+
 
 
 
