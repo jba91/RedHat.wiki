@@ -504,6 +504,51 @@ used to set and alter password aging parameters on a user account. It supports a
 
 `chage -d` ; specifies a date in the YYYY-MM-DD format or number of days since the epoch time. 
 
+`chage -e` ; Forces a user to change their password upon next logon
+
+`chage -k` ; Re-activated an expired user account without changing the password.
+
+
+
+## passwd command
+commonly used to set or modify a user's password. Can also be used to lock and unlock a user account and modify their password aging attributes. 
+
+`passwd -d` ; delete Deletes user password without expiring the user account
+`passwd -e` ; forces a user to change their password upon next login
+`passwd -k` ; reactivates an expired user account without changing the password
+`passwd -u` ; unlocks the user account
+
+## Useradd 
+picks up the default values from /etc/default
+
+
+Switching users with su command
+
+groupadd, groupmod groupdel
+add modify or delete a group account from the system.
+
+gpasswd used to add group admins, add or delete group members, assign or revoke a group password, and disable access to a group via the newgrp command. 
+
+# User Manager
+Graphical equivalent for performing most user and group administrative functions. This app can be used to view, add, modify and delete local users and group accounts, set and modify passwords aging, attributes, lock and unlock user accounts and so on.
+
+System-wide startup files set the general environment for all users at the time of their login to the system. These filesare located in the /etc directory and are maintained by the system administrator.
+
+# Chapter 10
+File system is a logical container that is used to stores files and directories. Each file system is created in a separated partition or logical volume. A typical RHEL system usually has numerous file systems. On installation `/` and `/boot` are created by default. 
+
+There are several different type of file systems supported in RHEL that maybe categorized in 3 basic disk groups; disk-based, network-based and memory based. 
+
+Disk-based file systems are typically created on hard drives using SCSI.
+
+Network-based file systems are basically disk-based file systems shared over the network for remote access.
+
+Memory-based file systems are virtual; they are created automatically at system startup and destroyed when the system goes down.
+
+### Extended File Systems
+3rd generation has been a part of RHEL for a long period of time. 
+
+Managing file systems involves such operations as creating, manually
 
 
 
