@@ -529,10 +529,19 @@ add modify or delete a group account from the system.
 
 gpasswd used to add group admins, add or delete group members, assign or revoke a group password, and disable access to a group via the newgrp command. 
 
-# User Manager
+# Managing Users, Groups, and Password Aging with the User Manager Tool
+## User Manager
 Graphical equivalent for performing most user and group administrative functions. This app can be used to view, add, modify and delete local users and group accounts, set and modify passwords aging, attributes, lock and unlock user accounts and so on.
 
 System-wide startup files set the general environment for all users at the time of their login to the system. These filesare located in the /etc directory and are maintained by the system administrator.
+
+# Chapt 09 
+# Partitioning and Managing Disk Storage
+Data is stored on disk drives that are logically divided into partitions. A partition can exist on a portion of a
+disk, on an entire disk, or it may span multiple disks. Each partition may contain a file system, a raw data
+space, a swap space, or a dump space.
+
+
 
 # Chapter 10
 File system is a logical container that is used to stores files and directories. Each file system is created in a separated partition or logical volume. A typical RHEL system usually has numerous file systems. On installation `/` and `/boot` are created by default. 
