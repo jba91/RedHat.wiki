@@ -541,6 +541,31 @@ Data is stored on disk drives that are logically divided into partitions. A part
 disk, on an entire disk, or it may span multiple disks. Each partition may contain a file system, a raw data
 space, a swap space, or a dump space.
 
+The parted tool is used to carve up disks on RHEL systems. This text-based, menu-driven program allows us to view,
+add, check, modify, copy, resize, and delete partitions. parted understands and supports both MBR and GPT schemes.
+It can be used to create up to 128 partitions on a single GPT disk.
+
+The gdisk utility is used to carve up disks using GPT format. This text-based, menu-driven program allows us to view,
+add, verify, modify, and delete partitions among other tasks. gdisk can be used to create up to 128 partitions on a single GPT disk on systems with UEFI firmware.
+
+Install the gnome-disk-utility package if this program is not present.
+Disk Utility may be launched by running the gnome-disks utility at the shell prompt or choosing Applications | Utilities | Disks. Some of the key functions that this tool allows us to perform include creating, modifying, and deleting a partition; formatting, modifying, mounting, unmounting, measuring read/write performance of, and encrypting a file system; and creating and restoring a disk image.
+
+The LVM solution is widely used for managing disk storage. It provides an abstraction layer between the physical
+storage and the file system, enabling the file system to be resized, to span across multiple physical disks, use random
+disk space, etc. allows us to accumulate spaces taken from one or several partitions or disks (called physical
+volumes) to form a logical container (called volume group)
+
+A physical volume (PV) is created when a block storage device such as a partition or an entire disk is brought under
+LVM control after going through the initialization process.
+
+A volume group (VG) is created when at least one physical volume is added to it. The space from all physical volumes
+in a volume group is aggregated to form one large pool of storage, which is then used to build one or more logical
+volumes.
+
+
+A volume group consists of a pool of storage taken from one or more physical volumes. This volume group space is
+divided into one or more logical partitions called logical volumes (LVs).
 
 
 # Chapter 10
