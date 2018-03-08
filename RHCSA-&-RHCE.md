@@ -580,13 +580,38 @@ Network-based file systems are basically disk-based file systems shared over the
 Memory-based file systems are virtual; they are created automatically at system startup and destroyed when the system goes down.
 
 ### Extended File Systems
-3rd generation has been a part of RHEL for a long period of time. 
+3rd generation has been a part of RHEL for a long period of time.
 
-Managing file systems involves such operations as creating, manually
+The structure of an extended file system is built on a partition or logical volume at the time of file system creation. This structure is divided into two sets. The first set holds the file system’s metadata information and it is very tiny. The second set stores the actual data and it occupies almost the entire partition or the logical volume space.
+
+The metadata includes the superblock, which keeps vital file system structural information, such as the type, size, and status of the file system, and the number of data blocks it contains.
+
+## XFS File System
+The X File System(XFS) is a high-performance 64-bit journaling file system type that was originally developed by Silicon Graphics  a little over 2 decades ago, and was used as the default file system in their version of UNIX. Later was ported to Linux. Today, it supports on most Linux distributions, including RHEL 7 that has it as the default file system type. XFS allows the creation of file systems and files up to 9EiB. It doesn't run file system checks onboot and it relies on the user to run xfs_repair utility manually to fix any issues if found. 
+
+## VFAT File System
+
+Virtual File Allocation Table. Introduced with Microsoft Windows 95 in 1995. Supported d255 characters in filenames including spaces and periods; however it still did not differentiate between lowercase and uppercase letters. VFAT support was added to linux and its still supported. RHEL7 is able to read and write files written in this format.
+
+
+Managing file systems involve such operations as creating, manually mounting, labeling, viewing, growing, shrinking, unmounting, automatically mounting, modifying attributes of, and removing a file system.
+
+File System Admin Commands
+* dumpe2fs - displays metadata information
+* e2fsck - checks if a file system for metadata consistency and repairs it. Can also be involved as fsck.ext3, fsck.ext4, 
+*  e2label modifies a label of an extended file system
+* mke2fs - create a file system. Can also be involved as mkfs.ext3, mkfs.ext4, mkfs -t ext3, and mkfs -t ext4.
+* resize2fs - resizes a file system.
+* mkfs.xfs - creates an XFS file system
+
+mount command is used to attach a file system to a desired point in the directory hierarchy to make it accessible to users and apps. The desired point is refered to as the mount point, which is in essence an empty directory created solely for this purpose. It requires the absolute pathname to the block device containing the file system.
+
+umount command is used to detach a file system from the directory hierarchy and make it inaccessible to users and applications. This command expects the absolute pathname to the block device containing the file system or its mount point name in order to detach it. 
+
+### UUID Universally Unique IDentifier
 
 
 
- 
 
 
 
