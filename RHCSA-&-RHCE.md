@@ -608,7 +608,39 @@ mount command is used to attach a file system to a desired point in the director
 
 umount command is used to detach a file system from the directory hierarchy and make it inaccessible to users and applications. This command expects the absolute pathname to the block device containing the file system or its mount point name in order to detach it. 
 
-### UUID Universally Unique IDentifier
+## Access Control Lists ACLs
+* They provide an extended group of permissions that may be set on files and directories. These permissions are in addition to the standard Linux file and directory permissions. 
+
+Access ACLs and Default ACLs
+* Access ACLs are set on individual files 
+* Default ACLs are only applied at the directory level
+
+### ACL Management Commands
+* chacl - Change ACL settings
+* getfacl - Display ACL settings for a file or directory
+* setfacl - set, modify, substitue and delete ACL settings. 
+
+
+# Chapt 11 Controlling Access through Firewall and SELinux
+
+Firewall - a protective layer that is configured between a private and public network to segregate traffic. Several types of firewalls - one that performs packet filtering. 
+
+* Encapsulation - header information is attached to a message during the formation of the packet. 
+
+firewalld - firewall service daemon. Firewall rulesets and iptables service can be configured through firewalld. One major advantage is the daemon's ability to apply updates without interrupting current network connections and can be done anytime. 
+
+`systemctl start firewalld`
+`systemctl stop firewalld`
+
+
+## SELinux Security Enhanced Linux
+Implementation of the Mandatory Access Control(MAC) architecture developed by NSA.
+
+Key Terms in SELinux
+* Subject - any user or process that accesses an object. Some examples include system_u for
+
+
+
 
 
 
