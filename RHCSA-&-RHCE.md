@@ -637,16 +637,31 @@ firewalld - firewall service daemon. Firewall rulesets and iptables service can 
 Implementation of the Mandatory Access Control(MAC) architecture developed by NSA.
 
 Key Terms in SELinux
-* Subject - any user or process that accesses an object. Some examples include system_u for
+* Subject - any user or process that accesses an object. Some examples include system_u for SELinux system user and unconfined_u for subjects that are not bound by the SELinux policy.
+* Object - a resource such as a file, directory,hardware device, network interface, port ,pipe, or socket that a subject accesses.  
+* Access - an action performed by the subject of the object. Including reading, creating or updating a file, creating or navigating a directory and accessing a network port or socket. 
+* Policy - defined ruleset that is enforced system-wide.
+*SELinux User - Several pre-defined SELinux user identities that exist in SELinux policy. These user identities are authorized for a particular set of roles. 
 
 
 
+# Chapt 12 Network Interfaces and Network Clients
+Hostname - unique alphanumeric label that is assigned to a system to identify it on the network.
+
+`# hostname`
+
+IPv4 address - represents a unique 32-bit software address that every single system.
 
 
+Class A  1 - 126 
+Class B  127-191
+Class C   192-223
+
+Subnetting - dividing a large network address into several more manageable logical sub-networks. 
+https://www.pluralsight.com/blog/it-ops/simplify-routing-how-to-organize-your-network-into-smaller-subnets
 
 
+OpenLDAP - networking protocol for obtaining centrally-stored information over the network.
 
-
-
-
+# Chapt 13 Securing Access with SSH and TCP Wrappers
 
