@@ -686,4 +686,9 @@ Copy file from local host to a remote host SCP example:
 
 Putty - A open-source Terminal emulator used for SSHing through Windows O.S.
 
+TCP Wrappers - host-based mechanism that is used to limit access to wrappers-aware TCP services on the system by inbound clients. Access can be controlled by specifying which services are allowed or denied access by which users and sources(host, domain, network).
 
+
+# Chapt 14 Shell Scripts
+
+What's a shell script? Text files that contain Linux commands, control structures and comments and they are written to automate long and repetitive tasks. Scripts can accept any simple to complex command.
