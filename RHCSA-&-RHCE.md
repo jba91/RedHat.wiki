@@ -665,3 +665,25 @@ OpenLDAP - networking protocol for obtaining centrally-stored information over t
 
 # Chapt 13 Securing Access with SSH and TCP Wrappers
 
+OpenSSH config files are in /etc/ssh/ssh_config
+In ssh_config:
+`# Host *`
+`# ForwardAgent no`
+`# ForwardX11 no`
+`# RhostsRSAAuthentication no`
+`# RSAAuthentication yes`
+`# PasswordAuthentication yes`
+`# HostbasedAuthentication no`
+`# GSSAPIAuthentication no`
+  
+### [SCP](https://haydenjames.io/linux-securely-copy-files-using-scp/)
+Copy file from a remote host to local host SCP example:
+`$ scp username@from_host:file.txt /local/directory/`
+
+ 
+Copy file from local host to a remote host SCP example:
+`$ scp file.txt username@to_host:/remote/directory/`
+
+Putty - A open-source Terminal emulator used for SSHing through Windows O.S.
+
+
