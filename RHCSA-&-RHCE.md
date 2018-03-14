@@ -692,3 +692,56 @@ TCP Wrappers - host-based mechanism that is used to limit access to wrappers-awa
 # Chapt 14 Shell Scripts
 
 What's a shell script? Text files that contain Linux commands, control structures and comments and they are written to automate long and repetitive tasks. Scripts can accept any simple to complex command.
+
+Use vi editor to create a shell script file (.sh).
+use `echo` to see the output of the shell script. 
+
+Parsing Command output
+
+Making a file `vi cmd_out.sh`
+`#!bin/bash
+SYSNAME=$(hostname)
+KERNVER='uname -r'
+echo "The hostname of this system is $SYSNAME".
+echo "This system is running kernel version: $KERNVER".
+`
+Output
+`jba@naruto:~$ sh cmd_out.sh 
+The hostname of this system is naruto.
+This system is running kernel version: uname -r.
+`
+Command line arguments (also called positional parameters) are the arguments supplied to a command or script to
+produce desired results in the output. The location of the arguments, as well as the location of the command or script
+itself, is stored in corresponding variables.
+* $0 Represents the command or script.
+* $1 to $9 Represents arguments 1 through 9.
+* ${10} and above Represents arguments 10 and beyond.
+* $# Represents the count of all arguments.
+* $* Represents all arguments.
+* $$ Represents the PID of the command or script.
+
+Interactive scripts prompt for an input and continue their execution based on the input received. The entered input is
+stored in a variable.
+
+`#!/bin/bash`
+
+`echo "Here is a list of files"`
+`ls -l`
+`echo "Enter name of files to be removed: \c"`
+`read FILE`
+`echo "Type 'y' to remove 'n' if you dont want to"`
+`/bin/rm -i $FILE`
+
+## Test conditions
+ can be set on numeric values, string values, or files using the test command.
+
+The if-then-fi statement evaluates the condition for true or false. It executes the specified action if the condition is true; otherwise, it will take you out of this construct. The if-then-fi statement begins with an if and ends in a fi, as depicted in the syntax below
+
+if condition
+then
+action
+fi
+
+The if-then-fi statement has a limitation and it can execute an action only if the specified condition is true. It quits the statement if the condition is not true.
+
+# Chapt 15 Configuring Bonding, Teaming, IPv6, and Routing
