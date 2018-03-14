@@ -745,3 +745,5 @@ fi
 The if-then-fi statement has a limitation and it can execute an action only if the specified condition is true. It quits the statement if the condition is not true.
 
 # Chapt 15 Configuring Bonding, Teaming, IPv6, and Routing
+Link aggregation is a term used in corporate networks to combine the capabilities of two or more physical or virtual
+Ethernet network interfaces to function as a single logical network pipe.
