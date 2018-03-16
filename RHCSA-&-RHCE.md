@@ -747,3 +747,33 @@ The if-then-fi statement has a limitation and it can execute an action only if t
 # Chapt 15 Configuring Bonding, Teaming, IPv6, and Routing
 Link aggregation is a term used in corporate networks to combine the capabilities of two or more physical or virtual
 Ethernet network interfaces to function as a single logical network pipe.
+
+Interface bonding provides the ability to bind two or more network interfaces together into a single, logical bonded
+channel that acts as the master for all slave interfaces that are added to it.
+
+An IP address is applied to the bond rather than to individual slaves within the bond. Users and applications will see the bond device as the connection to use rather than the individual interfaces within it.
+
+Interface teaming is introduced in RHEL7 as an additional choice to implement enhance throughput and fault tolerance
+at the network interface level. While bonding is still supported in RHEL7, it is not in conflict with teaming in any way.There are certain differences between the two though.
+
+https://www.auvik.com/media/blog/network-basics-link-aggregation/
+
+IPv6 can be assigned to interfaces using any of the network management tools available to us. The ip command, the
+NetworkManager tools, the Network Settings tool, and the Network Connections tool all have the ability to configure
+interfaces with IPv6 assignments.
+
+Routing is the process of choosing paths on the network along which to send network traffic. This process is
+implemented with the deployment of specialized and sophisticated hardware devices called routers. Routers are widely
+used on the Internet and in corporate networks for this purpose. A RHEL system may also be configured to route traffic
+to other networks; however, that capability will be not as sophisticated.
+
+A routing table preserves information about available routes and their status. It may be built and updated dynamically or manually by adding or removing routes. Managing routes involves adding, modifying, or deleting routes, and setting the default route.
+
+# Chapt 16 Synchronizing time with NTP
+Network Time Protocol (NTP) is a networking protocol for synchronizing the system clock with timeservers that are
+physically closer and redundant for high accuracy and reliability.
+
+# Chapt 17 Firewalld
+
+
+
