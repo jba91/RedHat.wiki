@@ -774,6 +774,20 @@ Network Time Protocol (NTP) is a networking protocol for synchronizing the syste
 physically closer and redundant for high accuracy and reliability.
 
 # Chapt 17 Firewalld
+Firewalld - allows the administrator to enter new security rules and activate them during runtime without disconnecting existing connections.
+
+Firewalld - Daemon Firewall - A daemon process that is responsible for the configuration and monitoring the system firewall rules. Configuration is stored in /etc/firewalld. 
+
+Firewalld zones classify incoming network traffic for firewall management. The zones have a level of trust for the network connections ranging from untrusted to trusted and they're based on principles such as an IP address or Network interface for inbound traffic. 
+Some Trust Levels:
+* Dropped - drop all inbound connections without sending a message back
+* Blocked = Block all inbound connections with a IPv4 prohibited message
+* Public = allows specific inbound connections, but blocks the rest. Default trust level
+* Trusted = allows all inbound connections
+
+You can change the default zone level in `/usr/lib/firewalld/zones/public.xml`
+
+
 
 
 
