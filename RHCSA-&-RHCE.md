@@ -787,6 +787,20 @@ Some Trust Levels:
 
 You can change the default zone level in `/usr/lib/firewalld/zones/public.xml`
 
+Using the command `firewalld-cmd` 
+
+Use the following command to view the default zone level
+`[jba@hosta ~] $ firewall-cmd --get-default-zone`
+`public `
+
+`[jba@hosta ~] $ firewall-cmd --get-active-zones`
+`public `
+`  interfaces: enp0s3`
+
+
+
+
+
 
 
 
