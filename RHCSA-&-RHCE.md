@@ -797,8 +797,13 @@ Use the following command to view the default zone level
 `public `
 `  interfaces: enp0s3`
 
+### Kerberos
+A network authentication protocol that presents a secure mechanism. Using a blend of a secret-key cryptography and a trusted third party to authenticate users to services running on remote services. 
 
-
+The authentication process can be seen as 3 parts: 
+1. Initial stage of getting a Ticket Granted Ticket(TGT) passport
+2. Service stage to obtain 
+3. 
 
 
 
